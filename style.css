@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+:root {
+  --mug-shaganakaguyn: #4e342e;
+  --surchi-guyn: #6f4e37;
+  --kremaguyn: #f8f5f2;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 75px;
+  font-family: "Cormorant Garamond", serif;
+}
+.button1:hover {
+  cursor: pointer;
+  background-color: #f5c28e;
+}
+header h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+.button1 {
+  width: 120px;
+  height: 40px;
+  background-color: var(--mug-shaganakaguyn);
+  border: none;
+  color: var(--kremaguyn);
+  font-family: "Cormorant Garamond", serif;
+  font-size: larger;
+  transition: 0.3s;
+}
+.nav1 {
+  display: flex;
+  gap: 12px;
+}
+nav:hover {
+  cursor: pointer;
+}
